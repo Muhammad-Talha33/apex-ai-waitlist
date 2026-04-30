@@ -1,6 +1,6 @@
 # Apex AI — Waitlist Landing Page Template
 
-A premium AI SaaS waitlist landing page built with Next.js 15, Tailwind CSS v4, and Framer Motion.
+A premium AI SaaS waitlist landing page built with Next.js, Tailwind CSS, and Framer Motion.
 
 ## Quick Start
 
@@ -85,8 +85,8 @@ Add your environment variables in the Vercel dashboard under **Settings → Envi
 
 ## Tech Stack
 
-- [Next.js 15](https://nextjs.org) (App Router, Server Components)
-- [Tailwind CSS v4](https://tailwindcss.com)
+- [Next.js](https://nextjs.org) (App Router, Server Components)
+- [Tailwind CSS](https://tailwindcss.com)
 - [Framer Motion](https://www.framer.com/motion/)
 - [Geist Font](https://vercel.com/font)
 - [Lucide React](https://lucide.dev)
